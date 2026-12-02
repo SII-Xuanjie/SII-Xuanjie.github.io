@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Xuanjie Mao / 毛宣杰 · Research & Field Notes</title>
+<meta name="description" content="Xuanjie Mao is a jointly trained PhD student at Fudan University and Shanghai Innovation Institute, working on agentic robotics.">
+<meta name="theme-color" content="#f6f8fb">
+<link rel="stylesheet" href="./style.css?v=4">
+<link rel="icon" href="./mark.svg" type="image/svg+xml">
+<script type="module" src="./main.js?v=4"></script>
+</head>
+<body>
+<a class="skip" href="#main" data-zh="跳到正文">Skip to content</a>
+<header class="bar"><div class="wrap nav">
+<a class="brand" href="#top" aria-label="Xuanjie Mao"><img src="./mark.svg" alt=""> XM<span> / </span>毛宣杰</a>
+<nav aria-label="Sections"><a href="#research" data-zh="研究">Research</a><a href="#work" data-zh="作品">Projects</a><a href="#education" data-zh="教育">Education</a><a href="#field" data-zh="山野">Field notes</a><a href="#contact" data-zh="联系">Contact</a></nav>
+<button id="lang" type="button" aria-label="Switch to Chinese" lang="zh-CN">中文</button>
+</div></header>
+<main id="main">
+<section class="hero" id="top">
+<div class="blueprint" aria-hidden="true"></div>
+<div class="wrap hero-grid">
+<div class="intro"><p class="mono kicker"><span class="signal"></span><span data-zh="研究档案 / 具身智能">RESEARCH PROFILE / EMBODIED AI</span></p>
+<h1>Xuanjie Mao<span class="han" lang="zh-CN">毛宣杰</span></h1>
+<p class="affiliation" data-zh="复旦大学与上海创智学院联合培养博士生">Joint PhD student at Fudan University and Shanghai Innovation Institute</p>
+<p class="lead" data-zh="我研究 Agentic Robotics：让开源多模态大模型与视觉–语言–动作模型（VLA）、世界动作模型（WAM）等协作，完成长程具身任务。">I study agentic robotics: how open-source multimodal models can work with vision–language–action models (VLAs), world action models (WAMs), and other systems to tackle long-horizon embodied tasks.</p>
+<div class="actions"><a class="button main-button" href="#research" data-zh="查看研究">View research</a><a class="button secondary" href="#field" data-zh="浏览山野手记">Browse field notes</a></div></div>
+<aside class="hero-side">
+<div class="lab">
+<div class="lab-top"><span class="mono" data-zh="我的三条研究主线">MY RESEARCH DIRECTIONS</span><span class="lab-dot" aria-hidden="true"></span></div>
+<div class="lab-visual" aria-hidden="true">
+<svg class="lab-fallback" viewBox="0 0 520 320"><defs><linearGradient id="traj" x2="1" y2="1"><stop stop-color="#8bbaf5"/><stop offset="1" stop-color="#344bc2"/></linearGradient></defs>
+<g fill="none" stroke="#799ce8" stroke-opacity=".33"><ellipse cx="260" cy="184" rx="177" ry="72"/><ellipse cx="260" cy="184" rx="140" ry="56"/><ellipse cx="260" cy="184" rx="100" ry="40"/></g>
+<path d="M69 210C142 282 161 89 250 107S330 241 447 121" fill="none" stroke="url(#traj)" stroke-width="3"/>
+<g fill="#4276dc"><circle cx="69" cy="210" r="4"/><circle cx="250" cy="107" r="4"/><circle cx="447" cy="121" r="4"/></g>
+</svg><canvas id="terrain" data-scene="trajectory"></canvas>
+<div class="viz-caption mono" data-zh="三条轨迹对应三条研究主线">THREE TRAJECTORIES, THREE RESEARCH DIRECTIONS</div>
+</div>
+<div class="track-tabs" role="tablist" aria-label="Research directions"><button type="button" id="track-embodied" class="track-tab track-0" role="tab" aria-controls="direction-embodied" aria-selected="true" tabindex="0"><span class="track-swatch" aria-hidden="true"></span><span data-zh="具身智能">Embodied Intelligence</span></button><button type="button" id="track-multimodal" class="track-tab track-1" role="tab" aria-controls="direction-multimodal" aria-selected="false" tabindex="-1"><span class="track-swatch" aria-hidden="true"></span><span data-zh="多模态大模型">Multimodal LLMs</span></button><button type="button" id="track-post-training" class="track-tab track-2" role="tab" aria-controls="direction-post-training" aria-selected="false" tabindex="-1"><span class="track-swatch" aria-hidden="true"></span><span data-zh="模型后训练">Model Post-training</span></button></div>
+<div class="track-details">
+<div class="track-detail track-0" id="direction-embodied" role="tabpanel" aria-labelledby="track-embodied" tabindex="0"><p class="track-source mono" data-zh="研究方向">RESEARCH DIRECTION</p><h2 data-zh="如何让不同模型协作完成长程任务？">How do models cooperate across a long task?</h2><p data-zh="我在探索如何用开源多模态大模型拆解任务、跟踪进度，再与 VLA 或 WAM 协作执行。环境变化或步骤失败时，系统要能判断何时重新观察、何时重新规划。">I’m exploring how an open multimodal model can break a task into steps and track progress, while VLA or WAM systems handle action. When the world changes or a step fails, the system should know when to check and replan.</p></div>
+<div class="track-detail track-1" id="direction-multimodal" role="tabpanel" aria-labelledby="track-multimodal" tabindex="0" hidden><p class="track-source mono" data-zh="CONFDET · NEURIPS 2026">CONFDET · NEURIPS 2026</p><h2 data-zh="模型能不能知道自己的检测不可靠？">Can the model tell when its detection is unreliable?</h2><p data-zh="ConfDet 从一个具体问题切入：当视觉语言模型输出目标框时，置信度应该反映检测质量，而不只是生成文本的概率。">ConfDet studies a concrete case: when a vision-language model predicts a bounding box, its confidence should reflect actual detection quality, rather than just how probable the generated text was.</p><a class="track-paper" href="#confdet" data-zh="查看 ConfDet">See ConfDet</a></div>
+<div class="track-detail track-2" id="direction-post-training" role="tabpanel" aria-labelledby="track-post-training" tabindex="0" hidden><p class="track-source mono" data-zh="CONFDET · 训练与校准">CONFDET · TRAINING AND CALIBRATION</p><h2 data-zh="怎样训练出有用的置信度？">How can training make confidence useful?</h2><p data-zh="在 ConfDet 中，先用监督微调教模型输出显式置信度 token，再用 GRPO 拉开正确与错误检测的分数，最后单独校准，让分数更接近实际正确率。">In ConfDet, supervised fine-tuning teaches the model to emit explicit confidence tokens. GRPO helps separate correct from incorrect detections; a separate calibration step then aligns scores with observed accuracy.</p><a class="track-paper" href="#confdet" data-zh="查看 ConfDet">See ConfDet</a></div>
+</div>
+</div>
+<div class="lab-foot"><figure class="portrait"><img src="./assets/portrait.webp" alt="Portrait of Xuanjie Mao" width="54" height="54"><figcaption><strong>Xuanjie Mao / 毛宣杰</strong><span data-zh="上海，中国">Shanghai, China</span></figcaption></figure><button class="motion" id="motion" type="button" hidden>Pause motion</button></div>
+</aside>
+</div>
+</section>
+<section class="research section" id="research"><div class="wrap">
+<div class="section-header"><div><p class="mono eyebrow" data-zh="01 / 研究">01 / RESEARCH</p><h2 data-zh="代表作">Selected research</h2></div><p data-zh="多模态模型不仅要给出答案，还应该知道自己的预测有多可靠。">A multimodal model should tell us not only what it sees, but how reliable its predictions are.</p></div>
+<article class="paper" id="confdet"><div class="paper-visual" aria-hidden="true"><div class="plot"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span>CONFIDENCE / ILLUSTRATION</span></div>
+<div class="paper-info"><div class="tags"><span>NEURIPS 2026</span><span data-zh="共同第一作者">CO-FIRST AUTHOR</span></div><h3>ConfDet<span data-zh="面向多模态大模型目标检测的可靠置信度学习">Learning Reliable Confidence for MLLM-based Detection</span></h3>
+<p class="authors"><strong>Xuanjie Mao*</strong>, Peng Ye*, Ziteng Ma, Lin Zhang, Jiakang Yuan, Haoyu Zhang, Fujun Han, Jiayuan Fan, Tao Chen</p>
+<p data-zh="ConfDet 把置信度变成检测模型可以直接学习的输出，并通过优化和校准，让分数更贴近实际检测质量。">ConfDet makes confidence an explicit, learnable detection output, then uses optimization and calibration to better align scores with detection quality.</p>
+<div class="paper-links"><a href="https://neurips.cc/Downloads/2026#:~:text=ConfDet%3A%20Learning%20Reliable%20Confidence%20for%20MLLM-based%20Detection" data-zh="NeurIPS 官方目录">NeurIPS listing</a><a href="https://ciram.fudan.edu.cn/24/f7/c49211a795895/page.htm" data-zh="复旦科研速递">Fudan research brief</a></div></div></article>
+</div></section>
+<section class="section projects" id="work"><div class="wrap">
+<div class="section-header"><div><p class="mono eyebrow" data-zh="02 / 个人作品">02 / PERSONAL PROJECTS</p><h2 data-zh="个人作品">Personal projects</h2></div></div>
+<article class="project-card">
+<div class="project-art" aria-hidden="true"><svg viewBox="0 0 360 240" focusable="false"><defs><pattern id="dotgrid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#b3c9ea"/></pattern></defs><rect width="360" height="240" fill="url(#dotgrid)"/><g fill="none" stroke="#8eaedc"><path d="M-10 195Q55 181 99 111t102-27t108-34t58-35"/><path d="M-10 211Q62 193 107 129t100-24t113-38t50-35"/><path d="M-10 227Q66 209 119 147t99-23t115-36t42-37"/><path d="M-10 240Q73 221 126 166t101-23t116-36t43-40"/><path d="M-10 177Q46 168 91 93t102-29t105-34t56-33"/></g><path d="m56 174 44-24 37-45 45 16 40-36 32 6 50-42" fill="none" stroke="#2358ad" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 7"/><g fill="#fff" stroke="#2358ad" stroke-width="3"><circle cx="56" cy="174" r="6"/><circle cx="304" cy="49" r="7"/></g></svg></div>
+<div class="project-copy"><p class="mono eyebrow" data-zh="徒步 · 网页工具">HIKING · WEB TOOL</p><h3>AI for Hiking</h3><p data-zh="我做的一个面向徒步场景的 AI 网页工具。">An AI web tool I built for hiking.</p><a class="button main-button" href="https://ai-for-hiking.ok.kimi.link/" data-zh="打开工具">Open the tool</a></div>
+</article></div></section>
+<section class="section education" id="education"><div class="wrap">
+<div class="section-header"><div><p class="mono eyebrow" data-zh="03 / 教育与荣誉">03 / EDUCATION &amp; HONORS</p><h2 data-zh="教育与荣誉">Education &amp; honors</h2></div></div>
+<div class="academic-grid"><div class="timeline">
+<article><p class="mono edu-year" data-zh="2026–至今">2026–PRESENT</p><h3 data-zh="复旦大学 · 上海创智学院">Fudan University · Shanghai Innovation Institute</h3><p data-zh="复旦大学未来信息创新学院与上海创智学院联合培养博士生">Joint PhD, Fudan University (College of Future Information Innovation) and Shanghai Innovation Institute</p><p data-zh="导师：陈涛、张翰博">Advisors: Tao Chen and Hanbo Zhang</p></article>
+<article><p class="mono edu-year">2022–2026</p><h3 data-zh="西安电子科技大学">Xidian University</h3><p data-zh="电子工程学院 · 本科">Undergraduate studies, School of Electronic Engineering</p><p data-zh="导师：冯伟">Advisor: Wei Feng</p></article>
+</div><aside class="honors"><h3 data-zh="本科荣誉与项目">Undergraduate honors &amp; projects</h3><ul>
+<li><span class="mono">2023–2024</span><strong data-zh="国家奖学金、校级优秀学生标兵">National Scholarship and university-level Outstanding Student Distinction</strong></li>
+<li><span class="mono">2024–2025</span><strong data-zh="国家奖学金">National Scholarship</strong></li>
+<li><strong data-zh="国家级奖项 1 项、省级奖项 4 项">1 national-level award and 4 provincial-level awards</strong></li>
+<li><strong data-zh="参与国家级大学生创新训练项目 3 项">Participated in 3 national undergraduate innovation training projects</strong></li>
+</ul></aside></div></div></section>
+<section class="field section" id="field"><div class="wrap">
+<div class="section-header"><div><p class="mono eyebrow" data-zh="04 / 实验室之外">04 / OUTSIDE THE LAB</p><h2 data-zh="山野手记">Field notes</h2></div><p data-zh="走过的地方，爬过的山。按下快门，记住途中。">Places I’ve travelled and trails I’ve walked, in photographs.</p></div>
+<div class="filter" role="group" aria-label="Filter photos">
+<button type="button" data-filter="all" aria-pressed="true" data-zh="全部">All</button><button type="button" data-filter="trail" aria-pressed="false" data-zh="徒步">Hiking</button><button type="button" data-filter="travel" aria-pressed="false" data-zh="旅行">Travel</button><span class="mono" id="count" aria-live="polite"></span>
+</div>
+<div id="gallery" class="gallery"></div>
+<noscript>Enable JavaScript to browse the photo gallery. 启用 JavaScript 后可浏览相册。</noscript>
+</div></section>
+<section id="contact" class="section contact"><div class="wrap contact-grid"><div><p class="mono eyebrow" data-zh="05 / 联系">05 / CONTACT</p><h2 data-zh="保持联系">Get in touch</h2><p data-zh="欢迎交流具身智能、机器人研究，也欢迎分享你的徒步路线。">Happy to talk about embodied AI, robotics research, or a trail worth taking.</p></div><div class="email-list">
+<a href="mailto:260108090043@sii.edu.cn"><span data-zh="学院邮箱">INSTITUTIONAL EMAIL</span><strong>260108090043@sii.edu.cn</strong></a>
+<a href="mailto:xuanjie05@gmail.com"><span data-zh="个人邮箱">PERSONAL EMAIL</span><strong>xuanjie05@gmail.com</strong></a>
+</div></div></section>
+</main>
+<footer><div class="wrap"><span>Xuanjie Mao / 毛宣杰</span><a href="#top" data-zh="返回顶部">Back to top</a></div></footer>
+<dialog id="lightbox" aria-label="Photo viewer"><div class="viewer"><button type="button" class="close" id="close" aria-label="Close photo">×</button><img id="large" alt=""><div class="viewer-bottom"><p id="caption"></p><button type="button" id="previous" aria-label="Previous photo">‹</button><button type="button" id="next" aria-label="Next photo">›</button></div></div></dialog>
+</body></html>
